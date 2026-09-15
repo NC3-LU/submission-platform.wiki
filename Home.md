@@ -1,6 +1,6 @@
 # NC3 Submission Platform
 
-The NC3 Submission Platform helps an organization collect information through online forms and review the responses in one place. It is built by the Luxembourg House of Cybersecurity.
+The NC3 Submission Platform helps an organization collect information through online forms and review the responses in one place. It is built by the National Cybersecurity Competence Center part of the Luxembourg House of Cybersecurity.
 
 A form owner creates the questions, decides who can respond, and shares the form. People fill it in and attach documents when needed. The owner and assigned reviewers can then read the responses and export them. Optional malware scanning checks attachments before reviewers download them.
 
